@@ -8,6 +8,14 @@
 
 ## Networking and Endpoints
 
+### VU23213
+
+### VU23214
+
+## Servers
+
+## 
+
 ## IT Professionalism
 
 ## Cyber Security Industry
@@ -18,6 +26,10 @@
 
 ### ICTPRG302
 
+## Networking and Endpoints
+
+## Servers
+
 ## IT Professionalism
 
-## Networking and Endpoints
+## IT Industry
