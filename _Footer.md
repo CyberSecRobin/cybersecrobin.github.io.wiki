@@ -6,7 +6,7 @@
 
 ### ICTPRG435
 
-## Networking and Endpoints
+## Networking, Endpoints and IoT
 
 ### VU23213
 
@@ -14,11 +14,25 @@
 
 ## Servers
 
-## 
+### ICTNWK422
+
+## Offensive Security (Red Teaming)
+
+## Defensive Security (Blue Teaming)
+
+## Web and Pentesting
 
 ## IT Professionalism
 
+### ICTICT443
+
+### VU23217
+
+### VU2321
+
 ## Cyber Security Industry
+
+
 
 # Information Technology Cert III
 
