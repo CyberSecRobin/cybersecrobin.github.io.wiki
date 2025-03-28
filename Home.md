@@ -1,4 +1,4 @@
-# Cyber Security Cert IV
+# 22603VIC - Cyber Security Cert IV
 
 ## Automation, scripting and programming
 ### ICTPRG434
@@ -9,11 +9,12 @@
 ### VU23214
 
 ## Servers
-
 ### ICTNWK422
-## Offensive Security (Red Teaming)
-## Defensive Security (Blue Teaming)
-## Web and Pentesting
+
+## Test Cyber Security
+### Red team
+### Blue team
+### Web
 
 ## IT Professionalism
 ### ICTICT443
@@ -24,10 +25,9 @@
 
 
 
-# Information Technology Cert III
+# ICT30120 - Information Technology Cert III
 
 ## Being an IT Professional
-
 ### BSBXTW301 - Work in a team
 ### ICTICT313 - Identify IP, ethics and privacy policies in ICT environments
 ### BSBCRT301 - Develop and extend critical and creative thinking skills
@@ -35,8 +35,6 @@
 ## Programming and Web Development
 ### ICTPRG302 - Apply introductory programming techniques
 ### ICTWEB304 - Build simple web pages
-
-## Networking and Endpoints
 
 ## IT Support
 ### ICTSAS311 - Maintain computer hardware
